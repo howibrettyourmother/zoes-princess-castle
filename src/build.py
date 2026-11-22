@@ -13,6 +13,9 @@ data={'ck':keys,'silent':'data:audio/mpeg;base64,'+b64(f'{D}/clips/silent.mp3'),
 import re
 sw=open(f'{D}/../sw.js').read()
 lst=["./","index.html","manifest.json","apple-touch-icon-120.png","apple-touch-icon-152.png","apple-touch-icon-167.png","apple-touch-icon.png","favicon-32.png","icon-192.png","icon-512.png","og.jpg"]+[f'assets/bg_{n}.jpg' for n in BG]+[f'assets/c/{k}.mp3' for k in keys]
+import glob as _glob
+music=[os.path.relpath(p,f'{D}/..') for p in sorted(_glob.glob(f'{D}/../music/*')) if p.endswith(('.m4a','.mp3','.js','.json'))]
+lst += music
 sw=re.sub(r"A=\[.*?\];","A="+json.dumps(lst)+";",sw,flags=re.S)
 open(f'{D}/../sw.js','w').write(sw)
 t=open(f'{D}/template.html').read().replace('/*__FONT__*/',b64(f'{D}/baloo.woff')).replace('/*__DATA__*/','const DATA='+json.dumps(data,separators=(',',':'))+';').replace('/*__GAME__*/',open(f'{D}/game.js').read().replace('addEventListener(\'resize\',fit);',open(f'{D}/extra.js').read()+'\n'+open(f'{D}/v2.js').read()+'\n'+open(f'{D}/v3.js').read()+'\n'+open(f'{D}/v4.js').read()+'\naddEventListener(\'resize\',fit);'))

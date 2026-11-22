@@ -3,7 +3,7 @@
 const AUD=(()=>{let C=null,M,mus,sfx,vox,clips={},un=false,cur=null,muted=localStorage.getItem('zpc_mute')==='1',song=null,nextT=0,step=0,silentEl=null;
   const mtof=m=>440*Math.pow(2,(m-69)/12),R=Math.random;
   function build(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;C=new AC();M=C.createGain();M.gain.value=muted?0:1;M.connect(C.destination);
-    const b=v=>{const g=C.createGain();g.gain.value=v;g.connect(M);return g};mus=b(.22);sfx=b(.5);vox=b(1.1);setInterval(sched,40)}
+    const b=v=>{const g=C.createGain();g.gain.value=v;g.connect(M);return g};mus=b(.22);sfx=b(.5);vox=b(1.1);/* synth disabled */0}
   function unlock(){try{if(!C)build();if(!C)return;if(C.state!=='running')C.resume().catch(()=>{});
     if(!silentEl){silentEl=document.createElement('audio');silentEl.setAttribute('playsinline','');silentEl.loop=true;silentEl.src=DATA.silent;silentEl.volume=.01}
     if(silentEl.paused){const p=silentEl.play();p&&p.catch&&p.catch(()=>{})}
@@ -48,7 +48,7 @@ const AUD=(()=>{let C=null,M,mus,sfx,vox,clips={},un=false,cur=null,muted=localS
     wheels:{bpm:150,mel:[72,0,77,0,77,77,77,0,81,0,84,0,81,0,77,0, 79,0,79,0,79,0,0,0,76,0,74,0,72,0,0,0, 72,0,77,0,77,77,77,0,81,0,84,0,81,0,77,0, 79,0,0,0,72,0,0,0,77,0,0,0,0,0,0,0],bass:[41,41,48,48,41,41,48,41],wave:'triangle',beat:1},
     abc:{bpm:120,mel:[72,0,72,0,79,0,79,0,81,0,81,0,79,0,0,0, 77,0,77,0,76,0,76,0,74,74,74,74,72,0,0,0, 79,0,79,0,77,0,0,0,76,0,76,0,74,0,0,0, 79,0,79,0,77,0,0,0,76,0,76,0,74,0,0,0],bass:[48,53,48,43,48,43,48,43],wave:'sine'},
     lull:{bpm:66,mel:[79,0,76,0,72,0,76,79, 81,0,79,0,76,0,0,0, 74,0,76,0,79,0,76,74, 72,0,0,0,0,0,0,0],bass:[48,53,48,43],wave:'sine'}};
-  function sched(){if(window.BGM&&BGM.ready)return;if(!song||!ok())return;const s=SONGS[song],e=60/s.bpm/2;if(nextT<C.currentTime)nextT=C.currentTime+.05;
+  function sched(){return;if(!song||!ok())return;const s=SONGS[song],e=60/s.bpm/2;if(nextT<C.currentTime)nextT=C.currentTime+.05;
     while(nextT<C.currentTime+.25){const m=s.mel[step%s.mel.length];if(m)tone(m,nextT,.22,e*2.2,s.wave==='sine'?undefined:s.wave,mus);
       if(step%8===0){tone(s.bass[(step/8|0)%s.bass.length],nextT,.3,e*7,'triangle',mus)}
       if(s.beat&&step%2===0){const g=C.createGain(),o=C.createOscillator();o.frequency.setValueAtTime(140,nextT);o.frequency.exponentialRampToValueAtTime(50,nextT+.12);g.gain.setValueAtTime(step%4===0?.5:.15,nextT);g.gain.exponentialRampToValueAtTime(.0001,nextT+.15);o.connect(g);g.connect(mus);o.start(nextT);o.stop(nextT+.2)}
