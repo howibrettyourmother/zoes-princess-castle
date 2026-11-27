@@ -5,12 +5,12 @@ pickuni|Pick your unicorn!|amy|1.2
 tapjump|Tap to jump!|amy|1.2
 star|A star!|amy|1.28
 heart|A heart!|amy|1.28
-great|You did it! Great job, Princess Zoe!|amy|1.15
+great|You did it! Great job, Princess Zoe!|edge-ana|1.15
 ball|Dance party!|amy|1.22
 tea|Tea party time!|amy|1.2
 yum|Yum yum!|amy|1.3
-dress|Dress up time!|amy|1.2
-pretty|So pretty!|amy|1.25
+dress|Dress up time!|edge-ana|1.2
+pretty|So pretty!|edge-ana|1.25
 bed|Time for bed. Night night!|amy|1.1
 friends|Who should come play?|amy|1.18
 sticker|You got a sticker!|amy|1.2
@@ -115,9 +115,9 @@ lf_Z|Zee says zzz, zzz, like zebra!|kv|1.15
 findl|Can you find the letter|amy|1.15
 trace|Trace it with your finger! Follow the sparkles!|amy|1.15
 ch1|Wonderful!|amy|1.15
-ch2|You did it!|amy|1.15
-ch3|Super job!|amy|1.15
-ch4|Hooray!|amy|1.15
+ch2|You did it!|edge-ana|1.15
+ch3|Super job!|edge-ana|1.15
+ch4|Hooray!|edge-ana|1.15
 count|Tap each one to count!|amy|1.15
 nm_go|Let's write your name, Zoe! Start at the green dot!|amy|1.15
 nm_yay|Zee! Oh! Ee! That spells Zoe! Hooray, Princess Zoe!|amy|1.15
@@ -208,7 +208,7 @@ dotsyay|It's a star!|amy|1.15
 balloon|Pop the balloons!|amy|1.15
 pattern|What comes next?|amy|1.15
 opp|Opposites!|amy|1.15
-album|Your sticker book!|amy|1.15
+album|Your sticker book!|edge-ana|1.15
 hint|Ooh, try another one!|amy|1.15
 count5|Let's count them!|amy|1.15
 more|Again!|amy|1.15
@@ -220,7 +220,7 @@ dad_hi|Daddy is here! Hi Zoe!|joe|1.0
 alex_hi|Hi Zoe! It's me, Alex!|ryan|1.25
 sh_house|A house!|amy|1.15
 deco|Let's decorate the castle!|amy|1.15
-deco_put|So pretty!|amy|1.15
+deco_put|So pretty!|edge-ana|1.15
 pets|Pet the kitties! Rub rub rub!|amy|1.15
 pets_love|The kitty loves you!|amy|1.15
 meow1|(recording)|rec|1
