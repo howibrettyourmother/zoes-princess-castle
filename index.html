@@ -82,12 +82,109 @@ canvas{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%}
 <script>
 const DATA={"ck":["title","hizoe","ride","pickuni","tapjump","star","heart","great","ball","tea","yum","dress","pretty","bed","friends","sticker","f_peach","f_rosa","f_elsa","f_anna","f_mom","f_gail","f_gammy","f_amanda","f_kids","bd","bd_hi","bd_wish","bd_c1","bd_c2","bd_c3","bd_gift","bd_wow","kit","kitpick","kitpretty","kitmeow","race","ready","win","medals","bus","bustap","busstop","school","busschool","s_hi","s_paint","s_count","s_circle","s_snack","s_good","n1","n2","n3","n4","n5","n6","n7","n8","n9","n10","ln_A","lf_A","ln_B","lf_B","ln_C","lf_C","ln_D","lf_D","ln_E","lf_E","ln_F","lf_F","ln_G","lf_G","ln_H","lf_H","ln_I","lf_I","ln_J","lf_J","ln_K","lf_K","ln_L","lf_L","ln_M","lf_M","ln_N","lf_N","ln_O","lf_O","ln_P","lf_P","ln_Q","lf_Q","ln_R","lf_R","ln_S","lf_S","ln_T","lf_T","ln_U","lf_U","ln_V","lf_V","ln_W","lf_W","ln_X","lf_X","ln_Y","lf_Y","ln_Z","lf_Z","findl","trace","ch1","ch2","ch3","ch4","count","nm_go","nm_yay","nm_sign","sg_hi","gm_zoe","sg_list","abc","abcsong","abcend","pj","climb","tuck","fluff","nl","canopy","stuffy","story1","story2","story3","story4","lully","night","sheep","morning","bath","bub","duck","sham","rinse","clean","stb","brush","feed","apple","unilove","gdn","plant","water","grow","bfly","bouq","c_pink","c_purple","c_blue","c_yellow","c_red","c_green","c_white","c_orange","c_navy","c_brown","c_black","c_rainbow","sh_circle","sh_square","sh_triangle","sh_star","sh_heart","op_big","op_small","op_up","op_down","op_day","op_night","op_hot","op_cold","op_fast","op_slow","fl_peach","fl_rosa","fl_elsa","fl_anna","fl_mom","fl_gail","fl_gammy","fl_amanda","fl_kids","fl_zoe","catch","mem","match","hide","found","sort","dots","dotsyay","balloon","pattern","opp","album","hint","count5","more","f_dad","f_alex","fl_dad","fl_alex","dad_hi","alex_hi","sh_house","deco","deco_put","pets","pets_love","meow1","meow2","meow3","meow4","meow5","purr","a_horse","a_dog","a_cow","a_duck","a_sheep","a_pig","a_rooster","a_owl","a_frog","an_cat","an_dog","an_cow","an_horse","an_duck","an_sheep","an_pig","an_rooster","an_owl","an_frog","an_q","an_free","farm","an_again","wd_mom","wd_dad","wd_alex","wd_dog","wd_cat","wd_sun","wd_hat","wd_bus","wd_cow","wd_pig","wd_red","wd_bed","wd_cup","wd_star","wd_love","words","wd_go","wd_yay","ln_W2","fullname","fn_yay","n11","n12","n13","n14","n15","n16","n17","n18","n19","n20","n21","n22","n23","n24","n25","n26","n27","n28","n29","n30"],"silent":"data:audio/mpeg;base64,SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAzAAAAAAAAAAAAAAD/84TAAAAAAAAAAAAASW5mbwAAAA8AAAAsAAARQAAQEBYWGxshISEmJiwsMjI3Nzc9PUJCSEhNTU1TU1lZXl5eZGRpaW9vdHR0enqAgIWFi4uLkJCWlpubm6GhpqasrLKysre3vb3CwsjIyM3N09PZ2dne3uTk6env7+/09Pr6//8AAAAATGF2YzYxLjE5AAAAAAAAAAAAAAAAJAMAAAAAAAAAEUC6GYXCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/80TEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TEUwAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TEpgAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy7/80TErAAAA0gAAAAAMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80TErAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80TErAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU=","bg":{"castle":"assets/bg_castle.jpg","meadow":"assets/bg_meadow.jpg","ballroom":"assets/bg_ballroom.jpg","tea":"assets/bg_tea.jpg","bedroom":"assets/bg_bedroom.jpg","bedroom2":"assets/bg_bedroom2.jpg","school":"assets/bg_school.jpg","town":"assets/bg_town.jpg","bath":"assets/bg_bath.jpg","stable":"assets/bg_stable.jpg","garden":"assets/bg_garden.jpg"}};
 </script><script>
+/*KFX-BEGIN*/
+/* kfx.js v1 - recorded sound effects for the Wilson kids' games.
+   One AAC sprite (audio/fx/fx.m4a + fx.json) of CC0 recordings (Kenney, OpenGameArt, Freesound CC0; see CREDITS-AUDIO.md).
+   KFX.init({ctx:()=>AudioContext, out:()=>node, base:'audio/fx/', v:'ver', muted:()=>bool, duck:(depth,ms)=>{}})
+   KFX.play('coin',{vol,rate})   KFX.bind(SFX,{gameName:'bankName'|['bankName',{opts}]|fn(args)->spec},{ok:fn})
+   Keeps polyphony low (global + per-sound caps), gaps repeated triggers, varies pitch a little and never repeats the same take twice. */
+(function(W){'use strict';
+var K=W.KFX={stats:{play:0,drop:0,steal:0,decoded:0,err:0},ready:false};
+var cfg={max:6},C=null,bus=null,ab=null,buf=null,idx=null,idxP=null,fetching=false,decoding=false,live=[],tlast={},lastI={},unlockedOnce=false;
+var TONAL={chime:1,bell:1,star:1,correct:1,sparkle:1,magic:1,gem:1,coin:1,coins:1,pickup:1,power:1,shield:1,drip:1};
+var JING={win:1,fanfare:1,levelup:1,sting:1,sad:1,fail:1,cheer:1,wow:1,airhorn:1,boom:1,roar:1,firework:1,rumble:1,stomp:1};
+function prof(n){
+  if(JING[n])return{gap:350,conc:1,jit:n==='boom'||n==='roar'||n==='stomp'?0.04:0,duck:n==='boom'||n==='stomp'||n==='rumble'?0.55:0.45,pri:3};
+  if(TONAL[n])return{gap:70,conc:n==='coin'?3:2,jit:0.025,pri:2};
+  if(n==='click'||n==='tap'||n==='tick'||n==='back'||n==='toggle'||n==='swipe'||n==='pop'||n==='squeak'||n==='pat'||n==='rustle')return{gap:55,conc:2,jit:0.06,pri:1};
+  return{gap:80,conc:2,jit:0.05,pri:2};
+}
+function getC(){var c=null;try{c=cfg.ctx&&cfg.ctx()}catch(e){}if(c!==C){C=c;bus=null}return C}
+function mkBus(){
+  if(bus||!C)return bus;
+  try{
+    bus=C.createGain();bus.gain.value=cfg.gain==null?0.9:cfg.gain;
+    var comp=C.createDynamicsCompressor();comp.threshold.value=-14;comp.knee.value=8;comp.ratio.value=6;comp.attack.value=0.003;comp.release.value=0.14;
+    bus.connect(comp);var o=typeof cfg.out==='function'?cfg.out():cfg.out;comp.connect(o||C.destination);
+  }catch(e){bus=null}
+  return bus;
+}
+function fetchSprite(){
+  if(fetching||!cfg.base)return;fetching=true;var q=cfg.v?('?v='+cfg.v):'';
+  try{
+    fetch(cfg.base+'fx.json'+q).then(function(r){return r.json()}).then(function(j){idx=j}).catch(function(){K.stats.err++});
+    fetch(cfg.base+'fx.m4a'+q).then(function(r){return r.arrayBuffer()}).then(function(a){ab=a;K.warm()}).catch(function(){K.stats.err++});
+  }catch(e){K.stats.err++}
+}
+K.warm=function(){
+  getC();if(!C||buf||decoding||!ab)return;decoding=true;
+  var done=function(b){decoding=false;if(b){buf=b;K.ready=true;K.stats.decoded=1}else K.stats.err++};
+  try{var p=C.decodeAudioData(ab.slice(0),done,function(){done(null)});if(p&&p.catch)p.catch(function(){})}catch(e){decoding=false}
+};
+K.init=function(o){
+  for(var k in o)cfg[k]=o[k];
+  fetchSprite();
+  if(!unlockedOnce){unlockedOnce=true;
+    ['pointerdown','touchend','click','keydown'].forEach(function(ev){W.addEventListener(ev,K.kick,{capture:true,passive:true})});
+    document.addEventListener('visibilitychange',function(){if(!document.hidden)setTimeout(K.kick,60)});
+    W.addEventListener('pageshow',function(){setTimeout(K.kick,60)});
+  }
+};
+/* gesture/visibility: make sure the context is running and the sprite is decoded (iOS needs resume() inside a tap) */
+K.kick=function(){getC();if(!C)return;try{if(C.state!=='running'&&!document.hidden){var p=C.resume();p&&p.catch&&p.catch(function(){})}}catch(e){}K.warm()};
+function pick(n,len){
+  if(len<2)return 0;var i,t=0;do{i=(Math.random()*len)|0}while(i===lastI[n]&&++t<6);lastI[n]=i;return i}
+K.play=function(name,o){
+  o=o||{};getC();
+  if(!C||C.state!=='running'||document.hidden)return false;
+  if(cfg.muted&&cfg.muted())return false;
+  if(!buf||!idx){K.warm();return false}
+  var v=idx[name];if(!v||!v.length){K.stats.miss=(K.stats.miss||0)+1;return false}
+  mkBus();if(!bus)return false;
+  var P=prof(name),t=C.currentTime;
+  if(t-(tlast[name]||-9)<P.gap/1000){K.stats.drop++;return false}
+  live=live.filter(function(x){return x.end>t});
+  var same=live.filter(function(x){return x.name===name});
+  if(same.length>=P.conc)steal(same[0],t);
+  if(live.length>=(cfg.max||6)){var lo=live[0];for(var i=1;i<live.length;i++)if(live[i].pri<lo.pri||(live[i].pri===lo.pri&&live[i].t0<lo.t0))lo=live[i];
+    if(lo.pri>P.pri){K.stats.drop++;return false}steal(lo,t)}
+  var seg=v[pick(name,v.length)],rate=(o.rate||1)*(1+(Math.random()*2-1)*(o.jit==null?P.jit:o.jit));
+  var s=C.createBufferSource(),g=C.createGain();s.buffer=buf;s.playbackRate.value=rate;
+  g.gain.value=(o.vol==null?1:o.vol);s.connect(g);g.connect(bus);
+  try{s.start(t,seg[0],seg[1])}catch(e){return false}
+  var rec={name:name,s:s,g:g,t0:t,end:t+seg[1]/rate+0.03,pri:P.pri};live.push(rec);
+  s.onended=function(){try{g.disconnect()}catch(e){}};
+  tlast[name]=t;K.stats.play++;
+  if(P.duck&&cfg.duck&&!o.noduck){try{cfg.duck(P.duck,seg[1]/rate*1000)}catch(e){}}
+  return true;
+};
+function steal(x,t){try{x.g.gain.cancelScheduledValues(t);x.g.gain.setTargetAtTime(0,t,0.008);x.s.stop(t+0.05)}catch(e){}x.end=t;K.stats.steal++}
+/* bind(SFX, MAP, {ok}) - replace the game's synth effects with recordings; unmapped names keep their old behavior */
+K.bind=function(SFX,MAP,opt){
+  opt=opt||{};var bound=[];
+  Object.keys(MAP).forEach(function(k){
+    if(!(k in SFX))return;var m=MAP[k];
+    SFX[k]=function(){
+      try{
+        if(opt.ok&&!opt.ok())return;
+        var spec=typeof m==='function'?m.apply(null,arguments):m;if(!spec)return;
+        if(typeof spec==='string')K.play(spec);
+        else if(spec instanceof Array)K.play(spec[0],spec[1]);
+        else if(spec.n)K.play(spec.n,spec);
+      }catch(e){}
+    };bound.push(k);
+  });
+  K.bound=(K.bound||[]).concat(bound);return bound;
+};
+})(window);
+
+/*KFX-END*/
 'use strict';
 // ================= audio (WebAudio, pre-recorded Piper clips; never speechSynthesis) =================
 const AUD=(()=>{let C=null,M,mus,sfx,vox,clips={},un=false,cur=null,muted=localStorage.getItem('zpc_mute')==='1',song=null,nextT=0,step=0,silentEl=null;
   const mtof=m=>440*Math.pow(2,(m-69)/12),R=Math.random;
-  function build(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;C=new AC();M=C.createGain();M.gain.value=muted?0:1;M.connect(C.destination);
-    const b=v=>{const g=C.createGain();g.gain.value=v;g.connect(M);return g};mus=b(.22);sfx=b(.5);vox=b(1.1);/* synth disabled */0}
+  function build(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;C=new AC();M=C.createGain();M.gain.value=muted?0:1;try{var lim=C.createDynamicsCompressor();lim.threshold.value=-2;lim.knee.value=0;lim.ratio.value=20;lim.attack.value=0.002;lim.release.value=0.12;lim.connect(C.destination);M.connect(lim)}catch(e){M.connect(C.destination)}
+    const b=v=>{const g=C.createGain();g.gain.value=v;g.connect(M);return g};mus=b(.22);sfx=b(.5);vox=b(1.1);try{KFX.init({ctx:()=>C,out:()=>sfx,muted:()=>muted,base:'audio/fx/',v:'20261128audio',gain:1.5,duck:(d,ms)=>{try{if(window.BGM&&BGM.duck)BGM.duck(d,ms)}catch(e){}}})}catch(e){}/* synth disabled */0}
   function unlock(){try{if(!C)build();if(!C)return;if(C.state!=='running')C.resume().catch(()=>{});
     if(!silentEl){silentEl=document.createElement('audio');silentEl.setAttribute('playsinline','');silentEl.loop=true;silentEl.src=DATA.silent;silentEl.volume=.01}
     if(silentEl.paused){const p=silentEl.play();p&&p.catch&&p.catch(()=>{})}
@@ -125,6 +222,7 @@ const AUD=(()=>{let C=null,M,mus,sfx,vox,clips={},un=false,cur=null,muted=localS
     neigh(){const t=C.currentTime;const g=C.createGain(),o=C.createOscillator(),l=C.createOscillator(),lg=C.createGain();o.type='sawtooth';o.frequency.setValueAtTime(900,t);o.frequency.exponentialRampToValueAtTime(420,t+.8);l.frequency.value=18;lg.gain.value=60;l.connect(lg);lg.connect(o.frequency);const f=C.createBiquadFilter();f.type='bandpass';f.frequency.value=1200;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.18,t+.05);g.gain.exponentialRampToValueAtTime(.0001,t+.85);o.connect(f);f.connect(g);g.connect(sfx);o.start(t);l.start(t);o.stop(t+.9);l.stop(t+.9)},
     splash(){const t=C.currentTime,n=C.createBufferSource(),b=C.createBuffer(1,C.sampleRate*.5,C.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,2);n.buffer=b;const f=C.createBiquadFilter();f.type='bandpass';f.frequency.value=1800;const g=C.createGain();g.gain.value=.5;n.connect(f);f.connect(g);g.connect(sfx);n.start(t)},
     fanfare(){const t=C.currentTime;[[72,0],[76,.15],[79,.3],[84,.45],[79,.7],[84,.85]].forEach(([m,d])=>{tone(m,t+d,.18,.5,'triangle');tone(m+12,t+d,.1,.6)})}};
+  /*KFX-BIND*/try{KFX.bind(S,{chime:'chime',meow:'meow',blow:['whoosh',{vol:.8}],shaker:'rustle',drum:'drum',bell:'bell',honk:'honk',sparkle:'sparkle',pop:'pop',jump:'jump',magic:'magic',yum:'yum',snore:['purr',{rate:.7}],chirp:['squeak',{rate:1.8,vol:.8}],squeak:'squeak',neigh:'whistle',splash:'splash',fanfare:'fanfare'},{ok:()=>C&&!muted&&C.state==='running'&&sfxOK()})}catch(e){console.warn('kfx',e)}
   // original little tunes (pentatonic, composed here) -- [melody notes per 8th, bass per bar]
   const SONGS={home:{bpm:100,mel:[76,79,81,79,76,74,72,74, 76,79,84,81,79,76,79,0, 81,84,86,84,81,79,76,79, 81,79,76,74,72,0,72,0],bass:[48,53,55,48],wave:'sine'},
     ball:{bpm:126,mel:[72,72,79,79,81,84,81,79, 77,77,76,76,74,79,72,0, 76,79,84,79,76,79,84,86, 84,81,79,76,74,76,72,0],bass:[48,45,41,43],wave:'triangle',beat:1},
@@ -1061,7 +1159,7 @@ window.hubSave=function(){try{save()}catch(e){}};addEventListener('pagehide',win
 
 </script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
-<script>/*bgm*/window.BGM_CFG={"id":"zoes-princess-castle","base":"music/","v":"20261122bgm","intro":"intro","introAreas":["home"],"skipIntroIf":function(){return /[?&]s=abc\b/.test(location.search)},"tracks":{"home":[96, 1],"ball":[85.714286, 1],"bday":[99.310345, 1],"wheels":[91.428571, 1],"lull":[80, 1]},"map":{"":""},"pos":"right:12px;top:70px","poll":function(){if(typeof AUD==='undefined')return{};return{area:AUD.song||'',speaking:AUD.speaking,muted:AUD.muted}}};</script><script src="music/bgm.js?v=20261122bgm" defer></script>
+<script>/*bgm*/window.BGM_CFG={"vol":0.4,"gain":{"home":8.1,"ball":8.1,"bday":8.0,"wheels":8.1,"lull":8.0,"intro":-0.0},"id":"zoes-princess-castle","base":"music/","v":"20261128audio","intro":"intro","introAreas":["home"],"skipIntroIf":function(){return /[?&]s=abc\b/.test(location.search)},"tracks":{"home":[96, 1],"ball":[85.714286, 1],"bday":[99.310345, 1],"wheels":[91.428571, 1],"lull":[80, 1]},"map":{"":""},"pos":"right:12px;top:70px","poll":function(){if(typeof AUD==='undefined')return{};return{area:AUD.song||'',speaking:AUD.speaking,muted:AUD.muted}}};</script><script src="music/bgm.js?v=20261128audio" defer></script>
 <script>/*sw-reload*/(function(){if(!('serviceWorker' in navigator))return;var sw=navigator.serviceWorker,had=!!sw.controller,done=false;
 sw.addEventListener('controllerchange',function(){if(!had){had=true;return}if(done)return;done=true;try{if(sessionStorage.swReloaded&&Date.now()-sessionStorage.swReloaded<10000)return;sessionStorage.swReloaded=Date.now()}catch(e){}location.reload()});
 function up(){if(sw.getRegistration)sw.getRegistration().then(function(g){if(g)g.update()}).catch(function(){})}

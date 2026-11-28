@@ -1,0 +1,32 @@
+# Audio credits (sound effects)
+
+All sound effects in `audio/fx/fx.m4a` are CC0 / public-domain recordings, trimmed, filtered, loudness-matched and packed into one AAC sprite. No attribution is required; credit is given anyway.
+
+- Freesound CC0: "Cartoon slide-fall" by plasterbrain - https://freesound.org/people/plasterbrain/sounds/395443/  (used for: whistle)
+- Freesound CC0: "Clown horn (single honk)" by Gimp_Revival - https://freesound.org/people/Gimp_Revival/sounds/588570/  (used for: honk)
+- Freesound CC0: "Clown too-doo horn" by FunWithSound - https://freesound.org/people/FunWithSound/sounds/608085/  (used for: honk)
+- Freesound CC0: "Slide whistle" by SamuelGremaud - https://freesound.org/people/SamuelGremaud/sounds/517633/  (used for: whistle)
+- Freesound CC0: "Squeaky toy" by Breviceps - https://freesound.org/people/Breviceps/sounds/468443/  (used for: squeak)
+- Kenney Interface Sounds (CC0) by Kenney - https://kenney.nl/assets  (used for: jump)
+- Kenney Music Jingles (CC0) by Kenney - https://kenney.nl/assets  (used for: fanfare)
+- Kenney RPG Audio (CC0) by Kenney - https://kenney.nl/assets  (used for: drum, rustle)
+- OpenGameArt CC0: 100-cc0-sfx by rubberduck - https://opengameart.org/content/100-cc0-sfx  (used for: bell, drum, jump)
+- OpenGameArt CC0: 18-random-video-game-sound-effects by bart - https://opengameart.org/content/18-random-video-game-sound-effects  (used for: squeak)
+- OpenGameArt CC0: 25-sounds-from-avalanche-minigame by fvcalderan - https://opengameart.org/content/25-sounds-from-avalanche-minigame  (used for: jump)
+- OpenGameArt CC0: 3-pop-sounds by wubitog - https://opengameart.org/content/3-pop-sounds  (used for: pop)
+- OpenGameArt CC0: 40-cc0-water-splash-slime-sfx by rubberduck - https://opengameart.org/content/40-cc0-water-splash-slime-sfx  (used for: splash)
+- OpenGameArt CC0: 7-eating-crunches by starninjas - https://opengameart.org/content/7-eating-crunches  (used for: yum)
+- OpenGameArt CC0: 80-cc0-rpg-sfx by rubberduck - https://opengameart.org/content/80-cc0-rpg-sfx  (used for: magic)
+- OpenGameArt CC0: air-whoosh by pyranostudios - https://opengameart.org/content/air-whoosh  (used for: whoosh)
+- OpenGameArt CC0: apple-bite by antumdeluge - https://opengameart.org/content/apple-bite  (used for: yum)
+- OpenGameArt CC0: bell-dingschimes by pwl - https://opengameart.org/content/bell-dingschimes  (used for: chime)
+- OpenGameArt CC0: boings by ezduzziteh - https://opengameart.org/content/boings  (used for: jump)
+- OpenGameArt CC0: cat-purr-meow by kerzoven - https://opengameart.org/content/cat-purr-meow  (used for: meow, purr)
+- OpenGameArt CC0: cure-magic by someoneman - https://opengameart.org/content/cure-magic  (used for: magic, sparkle)
+- OpenGameArt CC0: fabric-rustling by iochi-glaucus - https://opengameart.org/content/fabric-rustling  (used for: rustle)
+- OpenGameArt CC0: kitten-mew by antumdeluge - https://opengameart.org/content/kitten-mew  (used for: meow)
+- OpenGameArt CC0: meow by ignasd - https://opengameart.org/content/meow  (used for: meow)
+- OpenGameArt CC0: pop-effect-sounds by trezegames - https://opengameart.org/content/pop-effect-sounds  (used for: pop)
+- OpenGameArt CC0: swishes-sound-pack by artisticdude - https://opengameart.org/content/swishes-sound-pack  (used for: whoosh)
+
+Music loops and songs are the original tracks for these games (unchanged).
