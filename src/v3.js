@@ -1,5 +1,5 @@
 // ================= v3 polish: scene party, bus stops, castle decorating, pet the kitties =================
-// Violet and Dad never share a scene: on any day only one of them comes along.
+// Mommy and Daddy never share a scene: on any day only one of them comes along.
 function sceneParty(){const p=SAVE.party.filter(k=>FR[k]);if(p.indexOf('mom')>=0&&p.indexOf('dad')>=0){const d=new Date().getDate()%2?'mom':'dad';return p.filter(k=>k!==d)}return p}
 function busStops(){const fam=['dad','alex','mom'],p=sceneParty();const o=p.filter(k=>fam.indexOf(k)>=0).concat(p.filter(k=>fam.indexOf(k)<0));
   const s=o.slice(0,3).map(k=>({k:k}));['peach','rosa','elsa'].forEach(k=>{if(s.length<3&&o.indexOf(k)<0)s.push({k:k})});
