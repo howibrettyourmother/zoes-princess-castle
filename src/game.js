@@ -136,7 +136,7 @@ const FR={peach:{n:'Princess Peach',o:{skin:SKIN.l,hair:'#ffd560',hs:'long',dres
   anna:{n:'Anna',o:{skin:SKIN.l,hair:'#c8572a',hs:'braids2',dress:'#3f6fb5',dress2:'#e85d8a',crown:'flower',freck:1},v:'f_anna',fx:'🌸'},
   dad:{n:'Daddy',o:{skin:SKIN.l,hair:'#6b4a2a',hs:'short',boy:1,dress:'#57c785',dress2:'#c8f7d0',gown:false,pants:'#3f6fb5',shoe:'#5a3a22'},v:'f_dad',fx:'💚'},
   alex:{n:'Alex',o:{kid:1,skin:SKIN.l,hair:'#3a2416',hs:'short',boy:1,dress:'#1e8a96',dress2:'#e8b84a',gown:false,pants:'#2c4a7a',shoe:'#8b5a2e'},v:'f_alex',fx:'⚽'},
-  mom:{n:'Mommy',o:{skin:SKIN.l,hair:'#5a3a22',hs:'long',dress:'#b28dff',dress2:'#e0d0ff',gown:false,shoe:'#7a52c7'},v:'f_mom',fx:'💜'},
+  mom:{n:'Violet',o:{skin:SKIN.l,hair:'#5a3a22',hs:'long',dress:'#b28dff',dress2:'#e0d0ff',gown:false,shoe:'#7a52c7'},v:'f_mom',fx:'💜'},
   gail:{n:'Grandma Gail',o:{skin:SKIN.l,hair:'#d8d8de',hs:'bun',dress:'#5fc3a8',dress2:'#bff0e2',gown:false,glasses:1,shoe:'#2f8f77'},v:'f_gail',fx:'🌷'},
   gammy:{n:'Gammy',o:{skin:SKIN.l,hair:'#e8d4a8',hs:'short',dress:'#ff9a76',dress2:'#ffd6c6',gown:false,shoe:'#e0663a'},v:'f_gammy',fx:'🌺'},
   amanda:{n:'Teacher Amanda',o:{skin:SKIN.m,hair:'#3b2a20',hs:'pony',dress:'#ffcf4d',dress2:'#fff0b8',gown:false,glasses:1,shoe:'#c48d00'},v:'f_amanda',fx:'🍎'},
@@ -182,7 +182,8 @@ SCR.friends={bg:'castle',show(r){AUD.music('home');setTimeout(()=>AUD.say('frien
   const cols=6,rows=Math.ceil(FRK.length/cols),cw=Math.min(210,(W-200)/cols),ch=Math.min(300,(H-170)/rows-20),x0=(W-cols*cw)/2,y0=150;
   FRK.forEach((k,i)=>{const x=x0+(i%cols)*cw+cw/2,y=y0+(i/cols|0)*(ch+20)+ch;
     const card=el('div',r,`position:absolute;left:${x-cw/2+6}px;top:${y-ch}px;width:${cw-12}px;height:${ch}px;border-radius:30px;background:rgba(255,255,255,.75);box-shadow:0 6px 16px rgba(0,0,0,.15)`);
-    const c=grpChr(r,k,x,y-14,ch-40);const badge=el('div',r,`position:absolute;left:${x+cw/2-60}px;top:${y-ch+6}px;font-size:46px`,SAVE.party.includes(k)?'💖':'');
+    const c=grpChr(r,k,x,y-28,ch-58);const badge=el('div',r,`position:absolute;left:${x+cw/2-60}px;top:${y-ch+6}px;font-size:46px`,SAVE.party.includes(k)?'💖':'');
+    el('i',card,`position:absolute;left:4px;right:4px;bottom:8px;text-align:center;font-style:normal;font-weight:800;font-size:${Math.max(13,cw*.1|0)}px;line-height:1.1;color:#7b3fa0`,FR[k].n);
     const hit=el('div',r,`position:absolute;left:${x-cw/2+6}px;top:${y-ch}px;width:${cw-12}px;height:${ch}px;cursor:pointer`);
     tap(hit,()=>{AUD.say(FR[k].v);timers.push(setTimeout(()=>{if(cur==='friends')AUD.say('fl_'+k)},AUD.dur(FR[k].v)*1000+300));AUD.sfx('sparkle');anim(c,'hop');burst(r,x,y-ch*.6,[FR[k].fx,'✨','💖'],10);
       if(!SAVE.party.includes(k)){SAVE.party.push(k);if(SAVE.party.length>5)SAVE.party.shift();save();r.innerHTML='';SCR.friends.redraw(r)}})});},

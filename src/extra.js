@@ -3,7 +3,7 @@ const TODAY=new Date().toLocaleDateString('en-CA');
 function rng(seed){let s=0;for(const c of seed)s=(s*31+c.charCodeAt(0))>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
 const sayQ=(ks,gap)=>ks.forEach((k,i)=>timers.push(setTimeout(()=>{if(cur)AUD.say(k)},i*(gap||1700))));
 // kitty friends (same looks as Doodle & Zoe's kitties)
-const KITS={doodle:{c:'#f5a142',d:'#d9822b',w:'#fffaf3',eye:'#6d4c41',ear:'#ffb3c7',bow:'#ff5c9e',stripes:1,chonk:1,blaze:1},
+const KITS={doodle:{c:'#f5a142',d:'#d9822b',w:'#fffaf3',eye:'#6d4c41',ear:'#ffb3c7',stripes:1,chonk:1,blaze:1},
   snow:{c:'#fffdfb',d:'#e6dce3',w:'#ffffff',eye:'#64b5f6',ear:'#ffc1d6',fluff:1},
   galaxy:{c:'#9b7be0',d:'#7a5cc8',w:'#dccbff',eye:'#ffd54f',ear:'#ffc1e3',stars:1},
   tiny:{c:'#bbb6c1',d:'#9e98a6',w:'#f6f3f8',eye:'#81c784',ear:'#ffc1d6',small:1},
